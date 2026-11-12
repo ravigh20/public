@@ -36,4 +36,13 @@ I suggest refining one existing diagram based on this feedback and using it as t
 
 Thanks!
 
-**The central message:** We should retain PwC's presentation format, but the content must move from describing how the technology works to defining **when each pattern applies, how it must be secured, and how its controls are enforced**.
+**The central message:** We should retain PwC's presentation format, but the content must move from describing how the technology works to defining **when each pattern applies, how it must be secured, and how its controls are enforced**.4
+
+
+Until we have a clear understanding of each MCP pattern, including its applicability, architectural components, trust boundaries, and integration scenarios, it will be difficult to visualize the architecture and comprehensively define the associated security controls and requirements.
+
+The five MCP patterns already shared should serve as the foundation. We should first establish what each pattern represents, when it should be used, and how it differs from the others.
+
+Once these are clearly defined, we can systematically identify the applicable security controls, enforcement points, responsibilities, and implementation requirements.
+
+Otherwise, we risk producing generic diagrams with security terminology rather than actionable and reusable security reference architectures.
